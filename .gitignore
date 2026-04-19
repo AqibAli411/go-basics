@@ -1,0 +1,7 @@
+# compiled binaries
+01_hello_world/hello_world
+02_variables/02_variables
+
+# go build output
+*.exe
+*.out
